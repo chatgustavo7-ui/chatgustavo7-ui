@@ -1,12 +1,22 @@
 # Gustavo Vitória de Camargo
 
 **Fundador da [KRYPTA](https://krypta.online) · desenvolvedor de software full-stack · automação e agentes de IA**
-Brasil · trabalho remoto
+📍 Cascavel-PR · remoto preferencial (ou presencial em Cascavel) · **aberto a propostas**
 
 Coloco sistema em produção de ponta a ponta: modelo de dados, backend, interface, servidor, HTTPS, backup e monitoramento. Sem apresentação no lugar de software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Vitória_de_Camargo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 [![KRYPTA](https://img.shields.io/badge/krypta.online-071A2D?style=flat&logo=googlechrome&logoColor=00E5FF)](https://krypta.online)
+
+---
+
+## Procuro
+
+Uma vaga de **desenvolvedor full-stack com foco em IA e automação**, em um time onde eu aprenda com gente melhor e entregue produto de verdade. Remoto, ou presencial em Cascavel-PR. Também converso sobre parcerias e sociedade em produto.
+
+## Código aberto para ler
+
+**[krypta-barber](https://github.com/chatgustavo7-ui/krypta-barber)** — o SaaS abaixo, com código público: multi-tenant com Row-Level Security, pagamento marketplace e testes e2e.
 
 ---
 
@@ -34,7 +44,7 @@ Reescrita de um sistema legado: login por usuário com troca de senha no primeir
 | Suíte de BI | Consultas SQL para Power BI e um robô que atualiza e publica os relatórios sem depender de API do Azure. | PostgreSQL · Python · PowerShell |
 | Estacionamento SaaS | Plataforma multi-tenant com app Android para maquininhas POS (Gertec). | FastAPI · Android · PostgreSQL |
 
-Os repositórios desses projetos são privados, por serem de cliente ou de trabalho. Posso mostrar o código numa conversa.
+Os repositórios desses projetos são privados, por serem de cliente ou de trabalho. Posso mostrar o código numa conversa técnica.
 
 ## Ferramentas do dia a dia
 
