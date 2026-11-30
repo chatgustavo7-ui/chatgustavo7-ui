@@ -29,12 +29,12 @@ Agenda, ficha de clientes, agendamento online com sinal por Pix e relatórios, i
 
 ## Outros trabalhos
 
-Os repositórios abaixo são privados, por serem de cliente ou de trabalho. Posso mostrar o código numa conversa técnica.
+Os sistemas abaixo são privados, por serem de cliente ou de trabalho. Onde possível, publiquei uma demonstração da técnica. Posso mostrar mais numa conversa técnica.
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
 | **Reserva de frota multi-unidade** | Reescrita de um sistema legado: login por usuário, separação por unidade e migração integral do histórico. | React · Express · PostgreSQL |
-| **Validação de NF contra ERP** | Lê orçamentos e NFs em PDF e cruza com o cadastro do ERP. Uma trava determinística de medidas (`16MM`, `35KV`) roda antes da similaridade semântica, para não casar itens de bitola diferente. | Python · embeddings · Node.js |
+| **[Validação de NF contra ERP](https://github.com/chatgustavo7-ui/nf-erp-matcher)** | Lê orçamentos e NFs em PDF e cruza com o cadastro do ERP. Uma trava determinística de medidas (`16MM`, `35KV`) roda antes da similaridade semântica, para não casar itens de bitola diferente. O sistema é de cliente; a técnica tem **demo pública** no link. | Python · embeddings · Node.js |
 | **Agentes de IA 24h (Hermes)** | 29 perfis de especialista numa VPS própria, com bot e painel. É a operação interna da KRYPTA. | Python · Linux · Discord |
 | **GeoRef** | Plugin de CAD que alinha desenhos 2D a coordenadas reais e insere imagem de satélite georreferenciada. | C# · .NET · WPF |
 | **GVC Pulse** | Editor de código com quatro agentes de IA em sequência; cada agente só recebe as ferramentas que pode usar. | Rust · Tauri · React |
