@@ -1,9 +1,9 @@
 # Gustavo Vitória de Camargo
 
-**Fundador da [KRYPTA](https://krypta.online) · desenvolvedor de software full-stack · automação e agentes de IA**
+**Criador do ecossistema [KRYPTA](https://krypta.online) · desenvolvedor de software full-stack · automação e agentes de IA**
 📍 Cascavel-PR · remoto preferencial (ou presencial em Cascavel) · **aberto a propostas**
 
-Coloco sistema em produção de ponta a ponta: modelo de dados, backend, interface, servidor, HTTPS, backup e monitoramento. Sem apresentação no lugar de software.
+Engenheiro civil de formação em estágios (obra, aprovações, automação e inovação) que virou desenvolvedor automatizando o trabalho dos colegas. Coloco sistema em produção de ponta a ponta: modelo de dados, backend, interface, servidor, HTTPS, backup e monitoramento. Sem apresentação no lugar de software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Vitória_de_Camargo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 [![KRYPTA](https://img.shields.io/badge/krypta.online-071A2D?style=flat&logo=googlechrome&logoColor=00E5FF)](https://krypta.online)
