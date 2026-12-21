@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://gvcgroup.xyz"><img src="https://img.shields.io/badge/GVCgroup.xyz-071A2D?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="Portfólio e currículo"></a>
   <a href="https://krypta.online"><img src="https://img.shields.io/badge/krypta.online-071A2D?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="KRYPTA"></a>
   <a href="https://github.com/K-VERTICE"><img src="https://img.shields.io/badge/K--VERTICE-071A2D?style=for-the-badge&logo=github&logoColor=00E5FF" alt="K-VERTICE"></a>
 </p>
@@ -18,7 +19,7 @@ Vim da engenharia civil: estagiei em obra, aprovações de projeto e automação
 
 ## Aberto a oportunidades
 
-Busco vaga de **desenvolvedor full-stack com foco em IA e automação**, remoto ou presencial em Cascavel/PR, sem deixar de operar a KRYPTA. Também converso sobre parcerias e projetos de automação.
+Busco vaga remota de **desenvolvedor full-stack com foco em IA/automação** ou **suporte técnico SaaS/hosting** (Linux, DNS, domínios, e-mail, APIs), sem deixar de operar a KRYPTA. Inglês: leitura fluente e escrita para chat/e-mail; conversa funcional. Portfólio/currículo: [gvcgroup.xyz](https://gvcgroup.xyz) · [CV em PDF](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf).
 
 ## Projeto em destaque
 
@@ -35,6 +36,12 @@ Agenda, ficha de clientes, agendamento online com sinal por Pix, relatórios e P
 Casa itens de nota fiscal com o cadastro do ERP. Uma trava determinística de medidas (`16MM`, `35KV`) roda antes da similaridade de texto, para não casar itens de bitola diferente. Demo pública da técnica; o sistema de cliente é privado.
 
 `Python` `automação` `text-matching` `ERP`
+
+### VagaViva — agenda clínica sem buraco (MVP)
+Confirmação/remarcação por WhatsApp, lista de espera que recupera vaga cancelada, fila única da secretária, retornos e checklist anti-glosa. Piloto assistido de 14 dias em validação.
+
+### Precifica Autônomo — precificação offline
+PWA para gráfica, confeitaria, estética, marmita e designer: custo, tempo, margem, taxa, preço sugerido e por unidade, salvo localmente.
 
 ## Operação KRYPTA (privado)
 
