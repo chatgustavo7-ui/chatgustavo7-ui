@@ -45,6 +45,10 @@ I'm looking for a remote role as a **full-stack developer focused on AI and auto
 
 [Résumé (PDF, in Portuguese)](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portfolio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 
+### Certifications
+
+- [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Issued December 22, 2026
+
 </details>
 
 <details>
@@ -85,6 +89,10 @@ Busco un puesto remoto como **desarrollador full-stack enfocado en IA y automati
 
 [Currículum en PDF (en portugués)](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portafolio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 
+### Certificaciones
+
+- [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Emitido el 22 de diciembre de 2026
+
 </details>
 
 <details open>
@@ -124,5 +132,10 @@ Encontra no cadastro do ERP o item que veio na nota fiscal. Textos parecidos eng
 Procuro vaga remota como **desenvolvedor full-stack com foco em IA e automação** ou em **suporte técnico de SaaS e hospedagem** (Linux, DNS, domínios, e-mail e APIs). Em inglês, leio com fluência, escrevo em chat e e-mail e tenho conversação funcional.
 
 [Currículo em PDF](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portfólio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
+
+
+### Certificados
+
+- [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Emitido em 22/12/2026
 
 </details>
