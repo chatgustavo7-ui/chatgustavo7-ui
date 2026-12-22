@@ -1,61 +1,128 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Gustavo Vitória de Camargo — fundador da KRYPTA, full-stack, IA e automação" width="100%">
-</p>
+<img src="assets/hero.svg" alt="Gustavo Vitória de Camargo. Do canteiro de obra ao software em produção" width="100%">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://gvcgroup.xyz"><img src="https://img.shields.io/badge/GVCgroup.xyz-071A2D?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="Portfólio e currículo"></a>
-  <a href="https://krypta.online"><img src="https://img.shields.io/badge/krypta.online-071A2D?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" alt="KRYPTA"></a>
-  <a href="https://github.com/K-VERTICE"><img src="https://img.shields.io/badge/K--VERTICE-071A2D?style=for-the-badge&logo=github&logoColor=00E5FF" alt="K-VERTICE"></a>
+  <a href="https://gvcgroup.xyz">gvcgroup.xyz</a> ·
+  <a href="https://krypta.online">krypta.online</a> ·
+  <a href="https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427">LinkedIn</a> ·
+  <a href="https://github.com/K-VERTICE">@K-VERTICE</a>
 </p>
 
-# Gustavo Vitória de Camargo
+<details>
+<summary><b>English</b></summary>
+<br>
 
-Fundador da **KRYPTA** e desenvolvedor full-stack em Cascavel/PR, trabalhando remoto.
+I'm a full-stack developer based in Cascavel, Brazil, and the founder of **KRYPTA**. I work remotely.
 
-Construo software e automação prática para operações enxutas — hoje com foco em agências e equipes de social media: **briefing → copy → criativo → aprovação registrada → relatório**, com agentes de IA sob aprovação humana para gasto, publicação e envio.
+I started out in civil engineering. I interned on construction sites, in project approvals and in automation, and became a developer by automating my colleagues' work. I'm now studying Software Engineering, and I deliver complete systems, from the database to monitoring.
 
-Vim da engenharia civil: estagiei em obra, aprovações de projeto e automação/inovação, e foi automatizando o trabalho dos colegas que virei desenvolvedor. Curso Engenharia de Software e coloco sistema em produção de ponta a ponta — modelo de dados, backend, interface, servidor, HTTPS, backup e monitoramento.
+<img src="assets/sistema-en.svg" alt="Seven-storey building: data model, backend, interface, server, HTTPS, backup and monitoring" width="100%">
 
-## Aberto a oportunidades
+### krypta-barber: software for barbershops
 
-Busco vaga remota de **desenvolvedor full-stack com foco em IA/automação** ou **suporte técnico SaaS/hosting** (Linux, DNS, domínios, e-mail, APIs), sem deixar de operar a KRYPTA. Inglês: leitura fluente e escrita para chat/e-mail; conversa funcional. Portfólio/currículo: [gvcgroup.xyz](https://gvcgroup.xyz) · [CV em PDF](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf).
+Scheduling, customer records, online booking with a Pix deposit (Brazil's instant payment system) and reports, in an app you can install on your phone. Shops share one database, and PostgreSQL itself keeps them apart (Row-Level Security). Each barber connects their own Mercado Pago account and gets paid directly.
 
-## Projeto em destaque
+<img src="assets/barber-en.svg" alt="A query with no shop set returns 0 rows; Shop A only sees its own 3 rows" width="100%">
 
-### [krypta-barber](https://github.com/chatgustavo7-ui/krypta-barber) — SaaS multi-tenant para barbearias
-Agenda, ficha de clientes, agendamento online com sinal por Pix, relatórios e PWA instalável. No ar em [barber.krypta.online](https://barber.krypta.online).
+[See it live](https://barber.krypta.online) · [Read the code](https://github.com/chatgustavo7-ui/krypta-barber) · Next.js, TypeScript, PostgreSQL, Prisma, Mercado Pago
 
-- **Isolamento de verdade:** um banco só, com Row-Level Security do PostgreSQL — consulta sem filtro devolve zero linhas, não dado de outra barbearia.
-- **Pagamento marketplace:** o barbeiro conecta a própria conta (OAuth Mercado Pago) e recebe direto nela.
-- **Testado em navegador real:** agendamento online até a agenda, PWA offline e pagamentos.
+### nf-erp-matcher: invoices against the ERP
 
-`Next.js` `TypeScript` `PostgreSQL + RLS` `Prisma` `Mercado Pago` `PWA`
+Finds the ERP catalogue entry for each item on an invoice. Similar text can be misleading, so the size is checked before the wording.
 
-### [nf-erp-matcher](https://github.com/chatgustavo7-ui/nf-erp-matcher) — validação de NF contra ERP
-Casa itens de nota fiscal com o cadastro do ERP. Uma trava determinística de medidas (`16MM`, `35KV`) roda antes da similaridade de texto, para não casar itens de bitola diferente. Demo pública da técnica; o sistema de cliente é privado.
+<img src="assets/matcher-en.svg" alt="The 10MM cable, 88% similar, is blocked; the 16MM one, 72% similar, goes to review" width="100%">
 
-`Python` `automação` `text-matching` `ERP`
+[Read the code](https://github.com/chatgustavo7-ui/nf-erp-matcher) · Python, no external dependencies
 
-### VagaViva — agenda clínica sem buraco (MVP)
-Confirmação/remarcação por WhatsApp, lista de espera que recupera vaga cancelada, fila única da secretária, retornos e checklist anti-glosa. Piloto assistido de 14 dias em validação.
+### Also in the works
 
-### Precifica Autônomo — precificação offline
-PWA para gráfica, confeitaria, estética, marmita e designer: custo, tempo, margem, taxa, preço sugerido e por unidade, salvo localmente.
+- **VagaViva:** scheduling for clinics, with WhatsApp confirmation and a waiting list that refills cancelled slots. Being validated in an assisted pilot.
+- **Precifica Autônomo:** an offline app that works out prices from cost, time, margin and fees.
+- **AI agents at KRYPTA:** Claude, Codex and Antigravity run on our own server. Spending, publishing and sending only happen with human approval. Client and operations code is private.
 
-## Operação KRYPTA (privado)
+### Open to work
 
-| Frente | O que é |
-|---|---|
-| Painéis de operação | 12 espaços de operação/vendas alimentados por Data Bridge somente leitura |
-| Agent Bridge | Agentes (Claude/Codex/Antigravity) em VPS própria, papéis definidos, gate humano para gasto/publicação/envio |
-| Tracking honesto | Clique ≠ venda aprovada; corte de teste por venda aprovada, não por impressão |
-| Motion design | Criativos animados com benchmark de concorrente e QA de movimento |
+I'm looking for a remote role as a **full-stack developer focused on AI and automation**, or in **technical support for SaaS and hosting** (Linux, DNS, domains, email and APIs). My English: fluent reading, chat and email writing, and functional conversation. Portuguese is my native language.
 
-Código de cliente e de operação fica privado; mostro mais numa conversa técnica.
+[Résumé (PDF, in Portuguese)](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portfolio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 
-## Stack
+</details>
 
-`TypeScript` `React` `Next.js` `Node.js` `Python` `PostgreSQL` `Prisma` `C#/.NET` `Rust/Tauri` `Docker` `Linux` `nginx`
+<details>
+<summary><b>Español</b></summary>
+<br>
 
-Claude Code e agentes de IA fazem parte do meu fluxo de engenharia, com revisão humana antes de produção.
+Soy desarrollador full-stack en Cascavel, Brasil, y fundador de **KRYPTA**. Trabajo en remoto.
+
+Vengo de la ingeniería civil. Hice prácticas en obra, en aprobación de proyectos y en automatización, y me convertí en desarrollador automatizando el trabajo de mis compañeros. Hoy estudio Ingeniería de Software y entrego sistemas completos, desde la base de datos hasta el monitoreo.
+
+<img src="assets/sistema-es.svg" alt="Edificio de siete pisos: modelo de datos, backend, interfaz, servidor, HTTPS, copias de seguridad y monitoreo" width="100%">
+
+### krypta-barber: sistema para barberías
+
+Agenda, fichas de clientes, reservas en línea con anticipo por Pix (el pago instantáneo de Brasil) e informes, en una app que se instala en el móvil. Las barberías comparten la misma base de datos y es PostgreSQL quien las separa (Row-Level Security). Cada barbero conecta su cuenta de Mercado Pago y cobra directamente en ella.
+
+<img src="assets/barber-es.svg" alt="Una consulta sin barbería definida devuelve 0 filas; la Barbería A solo ve sus 3 filas" width="100%">
+
+[Ver en línea](https://barber.krypta.online) · [Ver el código](https://github.com/chatgustavo7-ui/krypta-barber) · Next.js, TypeScript, PostgreSQL, Prisma, Mercado Pago
+
+### nf-erp-matcher: facturas contra el ERP
+
+Encuentra en el catálogo del ERP el artículo que aparece en la factura. Los textos parecidos engañan, así que la medida se comprueba antes que la semejanza.
+
+<img src="assets/matcher-es.svg" alt="El cable de 10MM, 88% similar, queda bloqueado; el de 16MM, 72% similar, pasa a revisión" width="100%">
+
+[Ver el código](https://github.com/chatgustavo7-ui/nf-erp-matcher) · Python, sin dependencias externas
+
+### También estoy construyendo
+
+- **VagaViva:** agenda para clínicas, con confirmación por WhatsApp y lista de espera que recupera los turnos cancelados. En validación con un piloto asistido.
+- **Precifica Autônomo:** app que funciona sin internet y calcula precios según costo, tiempo, margen y comisiones.
+- **Agentes de IA en KRYPTA:** Claude, Codex y Antigravity trabajan en un servidor propio. Los gastos, las publicaciones y los envíos solo salen con aprobación humana. El código de clientes y de la operación es privado.
+
+### Abierto a oportunidades
+
+Busco un puesto remoto como **desarrollador full-stack enfocado en IA y automatización** o en **soporte técnico de SaaS y hosting** (Linux, DNS, dominios, correo y API). Mi lengua materna es el portugués. En inglés leo con fluidez, escribo en chat y correo, y mantengo una conversación funcional.
+
+[Currículum en PDF (en portugués)](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portafolio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
+
+</details>
+
+<details open>
+<summary><b>Português</b></summary>
+<br>
+
+Sou desenvolvedor full-stack em Cascavel, no Paraná, e fundador da **KRYPTA**. Trabalho remoto.
+
+Vim da engenharia civil. Estagiei em obra, em aprovação de projetos e em automação, e foi automatizando o trabalho dos colegas que virei desenvolvedor. Hoje curso Engenharia de Software e entrego sistemas completos, do banco de dados ao monitoramento.
+
+<img src="assets/sistema-pt.svg" alt="Prédio de sete andares: modelo de dados, backend, interface, servidor, HTTPS, backup e monitoramento" width="100%">
+
+### krypta-barber: sistema para barbearias
+
+Agenda, ficha de clientes, agendamento online com sinal por Pix e relatórios, em um app que instala no celular. As barbearias dividem o mesmo banco, e a separação é feita pelo próprio PostgreSQL (Row-Level Security). Cada barbeiro conecta sua conta do Mercado Pago e recebe direto nela.
+
+<img src="assets/barber-pt.svg" alt="Consulta sem barbearia definida devolve 0 linhas; a Barbearia A vê só as 3 linhas dela" width="100%">
+
+[Ver no ar](https://barber.krypta.online) · [Ver o código](https://github.com/chatgustavo7-ui/krypta-barber) · Next.js, TypeScript, PostgreSQL, Prisma, Mercado Pago
+
+### nf-erp-matcher: nota fiscal contra ERP
+
+Encontra no cadastro do ERP o item que veio na nota fiscal. Textos parecidos enganam, então a medida é conferida antes da semelhança.
+
+<img src="assets/matcher-pt.svg" alt="Cabo de 10MM, 88% parecido, é barrado; o de 16MM, 72% parecido, segue para revisão" width="100%">
+
+[Ver o código](https://github.com/chatgustavo7-ui/nf-erp-matcher) · Python, sem dependências externas
+
+### Também estou construindo
+
+- **VagaViva:** agenda para clínicas, com confirmação por WhatsApp e lista de espera que recupera a vaga cancelada. Em validação com piloto assistido.
+- **Precifica Autônomo:** app que funciona sem internet e calcula preço por custo, tempo, margem e taxa.
+- **Agentes de IA na KRYPTA:** Claude, Codex e Antigravity trabalham em servidor próprio. Gasto, publicação e envio só saem com aprovação humana. O código de clientes e da operação é privado.
+
+### Aberto a oportunidades
+
+Procuro vaga remota como **desenvolvedor full-stack com foco em IA e automação** ou em **suporte técnico de SaaS e hospedagem** (Linux, DNS, domínios, e-mail e APIs). Em inglês, leio com fluência, escrevo em chat e e-mail e tenho conversação funcional.
+
+[Currículo em PDF](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portfólio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
+
+</details>
