@@ -48,6 +48,7 @@ I'm looking for a remote role as a **full-stack developer focused on AI and auto
 ### Certifications
 
 - [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Issued December 22, 2026
+- [Anthropic Claude Academy — Claude Code 101](https://academy.claude.com/badges/024635f8-d38b-441b-a4cd-ae6b5fe20a9b) · Issued December 22, 2026
 
 </details>
 
@@ -92,6 +93,7 @@ Busco un puesto remoto como **desarrollador full-stack enfocado en IA y automati
 ### Certificaciones
 
 - [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Emitido el 22 de diciembre de 2026
+- [Anthropic Claude Academy — Claude Code 101](https://academy.claude.com/badges/024635f8-d38b-441b-a4cd-ae6b5fe20a9b) · Emitido el 22 de diciembre de 2026
 
 </details>
 
@@ -137,5 +139,6 @@ Procuro vaga remota como **desenvolvedor full-stack com foco em IA e automação
 ### Certificados
 
 - [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Emitido em 22/12/2026
+- [Anthropic Claude Academy — Claude Code 101](https://academy.claude.com/badges/024635f8-d38b-441b-a4cd-ae6b5fe20a9b) · Emitido em 22/12/2026
 
 </details>
