@@ -43,7 +43,7 @@ Finds the ERP catalogue entry for each item on an invoice. Similar text can be m
 
 I'm looking for a remote role as a **full-stack developer focused on AI and automation**, or in **technical support for SaaS and hosting** (Linux, DNS, domains, email and APIs). My English: fluent reading, chat and email writing, and functional conversation. Portuguese is my native language.
 
-[Résumé (PDF, in Portuguese)](https://gvcgroup.xyz/Gustavo-Vitoria-de-Camargo-CV.pdf) · [Portfolio](https://gvcgroup.xyz) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
+[Résumé (PDF)](https://gvcgroup.xyz/Gustavo-CV-Dev-EN.pdf) · [Portfolio](https://gvcgroup.xyz/en/) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 
 ### Certifications
 
